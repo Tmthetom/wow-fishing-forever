@@ -1,5 +1,10 @@
 # Contributing
 
+## Restart checklist
+
+- [ ] **Restore recurring upstream reviews.** When work resumes, set a recurring read-only check of [rsamf/wow-fishing-forever](https://github.com/rsamf/wow-fishing-forever). Compare the upstream default branch with the last reviewed commit and report relevant changes for the Windows fork. Record the full upstream SHA after each successful review. The last reviewed commit was [`b1b88a35c9d2446806e1c8e2bbce3db85844f1c2`](https://github.com/rsamf/wow-fishing-forever/commit/b1b88a35c9d2446806e1c8e2bbce3db85844f1c2).
+- [ ] **Audit feature parity.** Compare current upstream and fork commits and cite the code or tests for each finding. Prioritize randomization around movement and fishing, including timing, reaction delays, jumps, pauses, and other variations where present. For each feature, distinguish implementation, defaults, platform support, and controls exposed in the GUI. Cover capture, calibration, audio, diagnostics, and session controls. Recommend which gaps to adopt or test.
+
 ## Setup
 
 Install [uv](https://docs.astral.sh/uv/) and optionally [just](https://github.com/casey/just).
